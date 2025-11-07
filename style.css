@@ -1,0 +1,118 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* --------------- Hide arrows --------------- */
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* ------------------------------------------- */
+
+body {
+  background-color: #1d7fa9;
+  padding: 2.5rem;
+}
+
+main {
+  background-color: #0c4a6e;
+  color: #fcfcfc;
+
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+}
+
+.input {
+  border: 1px solid #fcfcfc;
+  border-radius: 5px;
+  background-color: #0c4a6e;
+  color: #fcfcfc;
+
+  width: 10rem;
+  height: 5.1875rem;
+  padding: 1rem;
+  margin-top: 1.5625rem;
+
+  font-size: 3.625rem;
+  font-weight: 800;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5625rem;
+}
+
+.convert-button {
+  color: #3d3d3d;
+  font-size: 1rem;
+
+  background-color: #fcfcfc;
+  padding: 0.5625rem 1.6875rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.convert-button:hover {
+  background-color: #dddddd;
+  transition: 1s;
+}
+
+.clear-button {
+  color: #fff;
+  font-size: 1rem;
+
+  background-color: #0c4a6e;
+  padding: 0.5625rem 1.6875rem;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.results-container-group {
+  background-color: #1f2937;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4375rem;
+  padding: 1.5625rem;
+}
+
+.results-container {
+  background-color: #2c3a4e;
+  padding: 1.9375rem;
+  border-radius: 0.3125rem;
+}
+
+.results-container > h3 {
+  color: #fcfcfc;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.results-container > p {
+  color: #e0e0e0;
+}

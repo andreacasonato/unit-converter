@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Metric/Imperial Unit Conversion</title>
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="calculator">
+      <main>
+        <h1>Metric/Imperial Unit Conversion</h1>
+        <input
+          class="input"
+          type="number"
+          min="0.1"
+          name=""
+          id="input-value-el"
+        />
+        <div class="buttons">
+          <button class="convert-button" id="button-el">Convert</button>
+          <button class="clear-button" id="button-clear-el">Clear</button>
+        </div>
+      </main>
+      <div class="results-container-group">
+        <div class="results-container">
+          <h3>Length (Meter/Feet)</h3>
+          <p>
+            <span id="length-input-value"></span> meters =
+            <span id="meters-to-feet"></span> feet |
+            <span id="length-input-value-2"></span> feet =
+            <span id="feet-to-meters"></span> meters
+          </p>
+        </div>
+        <div class="results-container">
+          <h3>Volume (Liters/Gallons)</h3>
+          <p>
+            <span id="length-input-value-3"></span> liters =
+            <span id="liters-to-gallons"></span> gallons |
+            <span id="length-input-value-4"></span> gallons =
+            <span id="gallons-to-liters"></span> liters
+          </p>
+        </div>
+        <div class="results-container">
+          <h3>Mass (Kilograms/Pounds)</h3>
+          <p>
+            <span id="length-input-value-5"></span> kilos =
+            <span id="kilos-to-pounds"></span> pounds |
+            <span id="length-input-value-6"></span> pounds =
+            <span id="pounds-to-kilos"></span> kilos
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
